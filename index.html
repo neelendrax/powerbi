@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber India Monthly Report — Power BI template</title>
+<style>
+  :root{
+    --bg:#eef0fa; --card:#ffffff; --ink:#0f172a; --ink2:#5b6478;
+    --line:#e6e9f3; --brand:#3f3fd0; --brand2:#4f46e5; --accent:#10b981;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg)}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);line-height:1.55;padding:0 16px 64px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{background:linear-gradient(100deg,#0b1b45,#1e2f7a 45%,#3f3fd0 85%,#4f46e5);
+    color:#fff;border-radius:0 0 24px 24px;padding:40px 36px 34px;margin:0 -16px 28px;
+    box-shadow:0 10px 30px rgba(30,41,99,.22)}
+  header .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#c7d2fe;font-weight:700}
+  header h1{font-size:30px;font-weight:800;letter-spacing:-.4px;margin:8px 0 6px}
+  header p{color:#dbe2ff;font-size:15px;max-width:60ch}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:26px 28px;margin-bottom:20px;box-shadow:0 4px 18px rgba(30,41,99,.06)}
+  .dl{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+  .dl .meta{flex:1;min-width:200px}
+  .dl h2{font-size:19px;font-weight:800;margin-bottom:4px}
+  .dl .sub{color:var(--ink2);font-size:14px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--brand2);color:#fff;
+    text-decoration:none;font-weight:700;font-size:16px;padding:15px 26px;border-radius:12px;
+    box-shadow:0 6px 16px rgba(79,70,229,.3);transition:transform .08s ease, box-shadow .08s ease;white-space:nowrap}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 9px 20px rgba(79,70,229,.36)}
+  .btn svg{width:20px;height:20px}
+  .shot{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin-top:4px}
+  h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--brand);font-weight:800;
+    margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  ol{margin:0 0 0 2px;padding:0;counter-reset:s;list-style:none}
+  ol li{position:relative;padding:0 0 14px 40px;counter-increment:s}
+  ol li:last-child{padding-bottom:0}
+  ol li::before{content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;
+    background:#eef0fb;color:var(--brand);font-weight:800;font-size:13px;display:grid;place-items:center}
+  code{background:#eef0f7;border-radius:6px;padding:1px 7px;font-size:.92em;
+    font-family:'Cascadia Code',Consolas,monospace;color:#1e293b;word-break:break-all}
+  .note{display:flex;gap:12px;background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:16px 18px;color:#7c2d12;font-size:14px}
+  .note b{color:#9a3412}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:620px){.two{grid-template-columns:1fr}header{padding:32px 22px 28px}.card{padding:22px}}
+  footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Enterprise Cybersecurity India</div>
+    <h1>Monthly KPI Report — Power BI template</h1>
+    <p>The full 10-page Power BI report structure. Download it, then drop in this month's
+       numbers and text. Sample data only — no confidential content on this page.</p>
+  </header>
+
+  <div class="card dl">
+    <div class="meta">
+      <h2>Download the template</h2>
+      <div class="sub">Power BI project (.pbip) · ~1 MB · opens in Power BI Desktop</div>
+    </div>
+    <a class="btn" href="CyberIndia_MonthlyReport_TEMPLATE.zip" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      Download ZIP
+    </a>
+  </div>
+
+  <div class="card">
+    <img class="shot" src="preview.png" alt="Preview of the report's first page">
+  </div>
+
+  <div class="card">
+    <h3>Open it</h3>
+    <ol>
+      <li>Unzip the download anywhere on your PC.</li>
+      <li>Double-click <code>CyberIndia_MonthlyReport.pbip</code> — it opens in Power BI Desktop.</li>
+      <li>It opens with sample numbers so you can see every page straight away.</li>
+    </ol>
+  </div>
+
+  <div class="two">
+    <div class="card">
+      <h3>Put the real numbers in</h3>
+      <ol>
+        <li>Save the real <code>CyberMetrics_Data.xlsx</code> (sent separately) to <code>C:\CyberMetrics\</code>.</li>
+        <li>In Power BI, click <b>Refresh</b>. Charts, SLA cards and KPI tiles fill in.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>Put the real text in</h3>
+      <ol>
+        <li>Click a summary / highlights text box on a page.</li>
+        <li>Paste that section's text from this month's notes file.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card note">
+    <div><b>Keep it this way:</b> this page holds the template only. The real numbers and the
+      incident write-ups travel separately (the Excel file and a notes file) and are never posted here.</div>
+  </div>
+
+  <footer>Internal use · built for the Cyber India monthly reporting process</footer>
+</div>
+</body>
+</html>
